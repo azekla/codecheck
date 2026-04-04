@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CodeCheck AI is an early-stage platform for checking programming and informatics assignments with faster feedback, more consistent evaluation, and scalable workflows for educators."
+    />
+    <title>CodeCheck AI - AI for Programming Assignment Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-bg" aria-hidden="true">
+      <div class="bg-orb bg-orb-one"></div>
+      <div class="bg-orb bg-orb-two"></div>
+      <div class="bg-grid"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="#top" aria-label="CodeCheck AI home">
+          <span class="brand-mark">CC</span>
+          <span class="brand-name">CodeCheck AI</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="#product">Product</a>
+          <a href="#audience">Who it's for</a>
+          <a href="#problem">Problem</a>
+          <a href="#features">Value</a>
+          <a href="#workflow">How it works</a>
+          <a href="#status">Status</a>
+          <a class="nav-button" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-space">
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Early-stage AI tooling for technical education</p>
+            <h1>CodeCheck AI helps educators review programming assignments with more speed, structure, and consistency.</h1>
+            <p class="hero-lead">
+              We are building an AI-powered platform for informatics and coding assessment workflows. The goal is
+              simple: reduce repetitive checking work, support clearer feedback, and make it easier to review more
+              student submissions without lowering quality.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#contact">Contact us</a>
+              <a class="button button-secondary" href="#product">See the concept</a>
+            </div>
+            <ul class="hero-notes" aria-label="Key product notes">
+              <li>MVP in development</li>
+              <li>Built for schools, courses, and learning programs</li>
+              <li>Focused on real assessment workflows, not generic AI demos</li>
+            </ul>
+          </div>
+
+          <div class="hero-panel reveal reveal-delay">
+            <div class="product-card">
+              <div class="card-topline">
+                <span class="status-pill">Current stage: concept validation + MVP in progress</span>
+              </div>
+              <h2>Designed for technical assignments where manual review takes time and consistency matters.</h2>
+              <div class="signal-grid">
+                <article>
+                  <span class="signal-label">Use case</span>
+                  <strong>Programming and informatics assignments</strong>
+                </article>
+                <article>
+                  <span class="signal-label">Primary users</span>
+                  <strong>Teachers, schools, online courses, education centers</strong>
+                </article>
+                <article>
+                  <span class="signal-label">Core outcome</span>
+                  <strong>Faster feedback and more scalable checking workflows</strong>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="product">
+        <div class="container section-stack reveal">
+          <div class="section-heading max-width-lg">
+            <p class="section-kicker">Short product description</p>
+            <h2>A practical layer for reviewing technical work.</h2>
+            <p>
+              CodeCheck AI is being developed as a lightweight assessment platform for coding and informatics tasks.
+              It is intended to help educators review submissions more efficiently, surface common issues earlier,
+              and provide students with clearer, more timely feedback.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="audience">
+        <div class="container">
+          <div class="section-heading reveal max-width-lg">
+            <p class="section-kicker">Who it is for</p>
+            <h2>Built for the people who teach and learn technical subjects.</h2>
+          </div>
+
+          <div class="card-grid card-grid-five">
+            <article class="info-card reveal">
+              <h3>Students</h3>
+              <p>Get clearer feedback on code and assignments while there is still time to improve.</p>
+            </article>
+            <article class="info-card reveal reveal-delay">
+              <h3>Teachers</h3>
+              <p>Reduce repetitive checking and spend more time on explanation, mentoring, and edge cases.</p>
+            </article>
+            <article class="info-card reveal reveal-delay-2">
+              <h3>Schools</h3>
+              <p>Support more consistent evaluation across instructors and class groups.</p>
+            </article>
+            <article class="info-card reveal">
+              <h3>Online courses</h3>
+              <p>Scale assignment review as submission volume grows without turning feedback into a bottleneck.</p>
+            </article>
+            <article class="info-card reveal reveal-delay">
+              <h3>Educational centers</h3>
+              <p>Handle practical coding tasks in structured learning programs with less manual overhead.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space section-contrast" id="problem">
+        <div class="container problem-layout">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Problem the product solves</p>
+            <h2>Programming assignments are useful to teach with, but expensive to review well.</h2>
+            <p>
+              Manual checking takes time. Feedback quality can vary between reviewers. As groups become larger,
+              students wait longer for answers and educators spend more effort on repetitive checks instead of deeper
+              teaching work.
+            </p>
+          </div>
+
+          <div class="problem-list reveal reveal-delay">
+            <article class="problem-item">
+              <h3>Slow feedback cycles</h3>
+              <p>Students often receive comments after the moment when the feedback would have been most useful.</p>
+            </article>
+            <article class="problem-item">
+              <h3>Inconsistent evaluation</h3>
+              <p>Different reviewers may emphasize different standards, which creates uneven outcomes.</p>
+            </article>
+            <article class="problem-item">
+              <h3>Limited scalability</h3>
+              <p>Growing cohorts and more assignments create operational pressure for schools and course teams.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="features">
+        <div class="container">
+          <div class="section-heading reveal max-width-lg">
+            <p class="section-kicker">Key value propositions</p>
+            <h2>Focused on the parts of assignment review that need better tooling.</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon">01</div>
+              <h3>Faster feedback delivery</h3>
+              <p>Support shorter review cycles so learners can iterate while the task is still fresh.</p>
+            </article>
+            <article class="feature-card reveal reveal-delay">
+              <div class="feature-icon">02</div>
+              <h3>More consistent checking</h3>
+              <p>Help align evaluation around clearer criteria instead of purely ad hoc reviewer judgment.</p>
+            </article>
+            <article class="feature-card reveal reveal-delay-2">
+              <div class="feature-icon">03</div>
+              <h3>Scalable educator workflows</h3>
+              <p>Reduce repetitive review load for instructors, mentors, and operations teams.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon">04</div>
+              <h3>Better support for learners</h3>
+              <p>Make feedback easier to understand and more actionable for students improving technical skills.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="workflow">
+        <div class="container">
+          <div class="section-heading reveal max-width-lg">
+            <p class="section-kicker">How it works</p>
+            <h2>A simple review workflow for technical assignments.</h2>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card reveal">
+              <span class="step-number">Step 1</span>
+              <h3>Collect the assignment context</h3>
+              <p>Submissions, task requirements, and checking criteria are prepared for structured review.</p>
+            </article>
+            <article class="step-card reveal reveal-delay">
+              <span class="step-number">Step 2</span>
+              <h3>Analyze the solution</h3>
+              <p>CodeCheck AI is designed to help identify relevant issues, patterns, and feedback points.</p>
+            </article>
+            <article class="step-card reveal reveal-delay-2">
+              <span class="step-number">Step 3</span>
+              <h3>Support educator review</h3>
+              <p>Teachers can review outputs, keep control over final evaluation, and deliver feedback more efficiently.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space section-contrast" id="benefits">
+        <div class="container benefit-layout">
+          <div class="section-heading reveal">
+            <p class="section-kicker">Why this is useful</p>
+            <h2>Useful for educators, helpful for learners.</h2>
+            <p>
+              The value of technical education depends on meaningful practice and useful feedback. CodeCheck AI is
+              being built to strengthen that loop rather than replace it.
+            </p>
+          </div>
+
+          <div class="benefit-panels">
+            <article class="benefit-card reveal">
+              <h3>For educators</h3>
+              <ul>
+                <li>Less time spent on repetitive checks</li>
+                <li>More consistent evaluation across groups</li>
+                <li>Better throughput when submission volume grows</li>
+              </ul>
+            </article>
+            <article class="benefit-card reveal reveal-delay">
+              <h3>For learners</h3>
+              <ul>
+                <li>Faster response on submitted work</li>
+                <li>Clearer guidance on what to improve</li>
+                <li>More support during iterative learning</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="status">
+        <div class="container">
+          <div class="status-card reveal">
+            <div class="status-copy">
+              <p class="section-kicker">Current status</p>
+              <h2>MVP in development</h2>
+              <p>
+                CodeCheck AI is currently an early-stage product. This landing page is part of concept validation and
+                public positioning while the MVP is being developed. The focus right now is on core workflow design,
+                practical usability, and real educational use cases.
+              </p>
+            </div>
+            <div class="status-points">
+              <span>Landing page live</span>
+              <span>Product concept being validated</span>
+              <span>MVP in progress</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="faq">
+        <div class="container">
+          <div class="section-heading reveal max-width-lg">
+            <p class="section-kicker">FAQ</p>
+            <h2>Early questions, answered clearly.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item reveal" open>
+              <summary>Is CodeCheck AI already fully launched?</summary>
+              <p>No. The project is still in an early stage, with landing page validation and MVP development in progress.</p>
+            </details>
+            <details class="faq-item reveal reveal-delay">
+              <summary>Who is the product meant for?</summary>
+              <p>It is intended for students, teachers, schools, online courses, and educational centers working with technical assignments.</p>
+            </details>
+            <details class="faq-item reveal reveal-delay-2">
+              <summary>Is the goal to replace teachers?</summary>
+              <p>No. The goal is to support review workflows, reduce repetitive manual checking, and help educators work more efficiently.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="cta">
+        <div class="container cta-card reveal">
+          <div>
+            <p class="section-kicker">Call to action</p>
+            <h2>Interested in the idea or want to follow the product as it develops?</h2>
+            <p>
+              We are open to early conversations with educators, schools, online learning teams, and partners in technical education.
+            </p>
+          </div>
+          <a class="button button-primary" href="#contact">Start a conversation</a>
+        </div>
+      </section>
+
+      <section class="section-space contact-section" id="contact">
+        <div class="container contact-layout reveal">
+          <div class="contact-copy">
+            <p class="section-kicker">Contact</p>
+            <h2>Get in touch</h2>
+            <p>
+              If you are exploring better ways to review programming assignments or want to discuss early use cases,
+              reach out directly.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-email" href="mailto:hello@codecheck-ai.com">hello@codecheck-ai.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div>
+          <p class="footer-brand">CodeCheck AI</p>
+          <p class="footer-note">Early-stage AI platform for checking informatics and programming assignments.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="#product">Product</a>
+          <a href="#workflow">How it works</a>
+          <a href="#status">Status</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
